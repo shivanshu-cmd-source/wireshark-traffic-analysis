@@ -1,0 +1,12 @@
+# Raw packet captures can contain private network data. Review before sharing.
+*.pcap
+*.pcapng
+*.cap
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.swp
+*~
